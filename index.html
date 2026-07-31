@@ -1,0 +1,2424 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>
+      AeroClimate HVAC | 24/7 AC Repair, Heating & Indoor Air Quality Pros
+    </title>
+    <!-- Google Fonts & FontAwesome -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <!-- TOP EMERGENCY TICKER -->
+    <div class="top-ticker">
+      <div class="top-ticker-left">
+        <div class="pulse-indicator"></div>
+        <span
+          ><strong>24/7 HVAC DISPATCH LIVE:</strong> Average Emergency Arrival:
+          <strong>26 Minutes</strong></span
+        >
+      </div>
+      <div>
+        <span
+          ><i class="fa-solid fa-snowflake"></i> EPA 608 Universal Certified •
+          NATE Master Technicians</span
+        >
+      </div>
+    </div>
+
+    <!-- NAVIGATION HEADER -->
+    <header>
+      <div class="navbar">
+        <a href="#home" class="logo" onclick="switchPage('home')">
+          <div class="logo-icon">
+            <i class="fa-solid fa-temperature-half"></i>
+          </div>
+          <span>AeroClimate</span>
+        </a>
+
+        <div class="nav-links">
+          <a
+            href="#home"
+            id="nav-home"
+            class="active"
+            onclick="switchPage('home')"
+            >Home</a
+          >
+          <a href="#services" id="nav-services" onclick="switchPage('services')"
+            >AC & Heating Rates</a
+          >
+          <a
+            href="#estimator"
+            id="nav-estimator"
+            onclick="switchPage('estimator')"
+            >Cost & SEER2 Calc</a
+          >
+          <a
+            href="#air-quality"
+            id="nav-air-quality"
+            onclick="switchPage('air-quality')"
+            >Air Quality & Ducts</a
+          >
+          <a
+            href="#emergency"
+            id="nav-emergency"
+            onclick="switchPage('emergency')"
+            >24/7 Emergency</a
+          >
+          <a href="#about" id="nav-about" onclick="switchPage('about')"
+            >Licensing & EPA</a
+          >
+          <a href="#contact" id="nav-contact" onclick="switchPage('contact')"
+            >Contact & VIP Club</a
+          >
+        </div>
+
+        <div class="nav-actions">
+          <div class="mobile-hamburger" onclick="toggleDrawer()">
+            <i class="fa-solid fa-bars"></i>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <!-- MOBILE DRAWER -->
+    <div class="mobile-drawer" id="mobileDrawer">
+      <div class="drawer-top">
+        <div class="logo">
+          <div class="logo-icon">
+            <i class="fa-solid fa-temperature-half"></i>
+          </div>
+          <span>AeroClimate</span>
+        </div>
+        <div
+          style="font-size: 1.6rem; cursor: pointer"
+          onclick="toggleDrawer()"
+        >
+          &times;
+        </div>
+      </div>
+      <div class="drawer-links">
+        <a href="#home" onclick="switchPage('home')"
+          >Home & Conversion Engine</a
+        >
+        <a href="#services" onclick="switchPage('services')"
+          >AC & Heating Rates</a
+        >
+        <a href="#estimator" onclick="switchPage('estimator')"
+          >Cost & SEER2 Estimator</a
+        >
+        <a href="#air-quality" onclick="switchPage('air-quality')"
+          >Indoor Air Quality & Ducts</a
+        >
+        <a href="#emergency" onclick="switchPage('emergency')"
+          >24/7 Emergency Dispatch</a
+        >
+        <a href="#about" onclick="switchPage('about')"
+          >Licensing, EPA & Warranty</a
+        >
+        <a href="#contact" onclick="switchPage('contact')"
+          >Contact & VIP Club</a
+        >
+      </div>
+      <div style="margin-top: auto; padding-top: 20px">
+        <button
+          class="btn btn-red"
+          style="width: 100%"
+          onclick="openBookingModal('Mobile Emergency Dispatch')"
+        >
+          Call Emergency Truck
+        </button>
+      </div>
+    </div>
+
+    <!-- =================================================================== -->
+    <!-- PAGE 1: HOME PAGE & CONVERSION ENGINE (`#home`)                    -->
+    <!-- =================================================================== -->
+    <div id="home" class="page-view active">
+      <!-- Dual Climate Hero -->
+      <section class="section-padding bg-light" style="padding-top: 60px">
+        <div class="container grid-2">
+          <div>
+            <span
+              class="pill-tag"
+              style="
+                background: var(--flame-light);
+                color: var(--flame-red);
+                border-color: #fecdd3;
+              "
+            >
+              <i class="fa-solid fa-fire-flame-curved"></i> Perfect Home Climate
+              Year-Round
+            </span>
+            <h1
+              style="
+                font-size: 3.4rem;
+                font-weight: 800;
+                line-height: 1.15;
+                margin: 20px 0;
+                color: var(--navy-dark);
+              "
+            >
+              Stay Cool in Summer,
+              <span style="color: var(--cool-blue)">Warm in Winter</span>
+            </h1>
+            <p
+              style="
+                font-size: 1.15rem;
+                color: var(--slate-body);
+                margin-bottom: 30px;
+              "
+            >
+              EPA 608 Universal Certified HVAC technicians. Upfront flat-rate
+              pricing, high-efficiency SEER2 upgrades, and 24/7 emergency
+              dispatch.
+            </p>
+            <div style="display: flex; gap: 16px; flex-wrap: wrap">
+              <button
+                class="btn btn-blue"
+                style="padding: 16px 32px; font-size: 1.05rem"
+                onclick="switchPage('estimator')"
+              >
+                <i class="fa-solid fa-calculator"></i> Calculate Install Price
+              </button>
+              <button
+                class="btn btn-outline"
+                style="padding: 16px 32px; font-size: 1.05rem"
+                onclick="switchPage('services')"
+              >
+                Seasonal Tune-Up $79
+              </button>
+            </div>
+
+            <div
+              style="
+                display: flex;
+                gap: 30px;
+                margin-top: 40px;
+                padding-top: 25px;
+                border-top: 1px solid var(--border-color);
+              "
+            >
+              <div>
+                <strong style="font-size: 1.8rem; color: var(--navy-dark)"
+                  >18,000+</strong
+                >
+                <p style="font-size: 0.85rem; color: var(--slate-light)">
+                  Systems Serviced
+                </p>
+              </div>
+              <div>
+                <strong style="font-size: 1.8rem; color: var(--navy-dark)"
+                  >4.9/5 ★</strong
+                >
+                <p style="font-size: 0.85rem; color: var(--slate-light)">
+                  Google Reviews
+                </p>
+              </div>
+              <div>
+                <strong style="font-size: 1.8rem; color: var(--navy-dark)"
+                  >10-Year</strong
+                >
+                <p style="font-size: 0.85rem; color: var(--slate-light)">
+                  Equipment Warranty
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Hero Photo -->
+          <div style="position: relative">
+            <img
+              src="https://images.unsplash.com/photo-1621905251189-08b45d6a269e?auto=format&fit=crop&w=1000&q=80"
+              style="
+                border-radius: var(--radius-lg);
+                box-shadow: var(--shadow-hover);
+              "
+              alt="HVAC Tech At Work"
+            />
+            <div
+              style="
+                position: absolute;
+                bottom: 20px;
+                left: 20px;
+                background: rgba(255, 255, 255, 0.95);
+                backdrop-filter: blur(8px);
+                padding: 16px 22px;
+                border-radius: var(--radius-md);
+                box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
+                display: flex;
+                align-items: center;
+                gap: 15px;
+              "
+            >
+              <i
+                class="fa-solid fa-leaf"
+                style="font-size: 1.8rem; color: #16a34a"
+              ></i>
+              <div>
+                <strong style="font-size: 0.95rem; display: block"
+                  >SEER2 High Efficiency</strong
+                >
+                <span style="font-size: 0.8rem; color: var(--slate-light)"
+                  >Save up to 45% on monthly electric bills.</span
+                >
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Emergency Call Bar -->
+      <section class="section-padding bg-navy" style="padding: 40px 0">
+        <div
+          class="container"
+          style="
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 20px;
+          "
+        >
+          <div>
+            <h3 style="font-size: 1.8rem; font-weight: 800; color: white">
+              No AC in 95° Heat or No Heat in Freezing Cold?
+            </h3>
+            <p style="color: #94a3b8">
+              Emergency mobile units on standby across all metropolitan
+              districts.
+            </p>
+          </div>
+          <button
+            class="btn btn-red"
+            style="font-size: 1.1rem; padding: 16px 36px"
+            onclick="openBookingModal('Immediate HVAC Emergency')"
+          >
+            <i class="fa-solid fa-phone"></i> Call (800) 555-AERO
+          </button>
+        </div>
+      </section>
+
+      <!-- Core Services Grid -->
+      <section class="section-padding bg-white">
+        <div class="container">
+          <div class="section-header">
+            <span class="pill-tag">HVAC Solutions</span>
+            <h2>Our Core Climate Services</h2>
+            <p>Delivered by EPA Universal Certified, NATE-Master Engineers.</p>
+          </div>
+
+          <div class="grid-4">
+            <div class="photo-card">
+              <div class="card-img-wrap">
+                <img
+                  src="https://images.unsplash.com/photo-1621905252507-b35492cc74b4?auto=format&fit=crop&w=600&q=80"
+                  alt="AC Repair"
+                />
+                <span class="card-badge">Same-Day</span>
+              </div>
+              <div class="card-body">
+                <h3>Air Conditioning Repair & Tune</h3>
+                <p
+                  style="
+                    color: var(--slate-light);
+                    font-size: 0.9rem;
+                    margin: 10px 0;
+                  "
+                >
+                  Refrigerant leak test, compressor repair, electrical check,
+                  and coil wash.
+                </p>
+                <strong
+                  style="
+                    color: var(--cool-blue);
+                    font-size: 1.1rem;
+                    margin-bottom: 15px;
+                  "
+                  >Tune-Up Special: $79</strong
+                >
+                <button
+                  class="btn btn-outline"
+                  style="width: 100%"
+                  onclick="openBookingModal('AC Tune-Up')"
+                >
+                  Book AC Service
+                </button>
+              </div>
+            </div>
+
+            <div class="photo-card">
+              <div class="card-img-wrap">
+                <img
+                  src="https://images.unsplash.com/photo-1505798577917-a65157d3320a?auto=format&fit=crop&w=600&q=80"
+                  alt="Heating Furnace"
+                />
+                <span class="card-badge" style="background: var(--flame-red)"
+                  >Essential</span
+                >
+              </div>
+              <div class="card-body">
+                <h3>Furnace & Heating Repair</h3>
+                <p
+                  style="
+                    color: var(--slate-light);
+                    font-size: 0.9rem;
+                    margin: 10px 0;
+                  "
+                >
+                  Heat exchanger safety check, igniter replacement, and flame
+                  sensor cleaning.
+                </p>
+                <strong
+                  style="
+                    color: var(--cool-blue);
+                    font-size: 1.1rem;
+                    margin-bottom: 15px;
+                  "
+                  >Safety Check: $89</strong
+                >
+                <button
+                  class="btn btn-blue"
+                  style="width: 100%"
+                  onclick="openBookingModal('Heating Furnace Repair')"
+                >
+                  Book Furnace Service
+                </button>
+              </div>
+            </div>
+
+            <div class="photo-card">
+              <div class="card-img-wrap">
+                <img
+                  src="https://images.unsplash.com/photo-1585421514738-01798e348b17?auto=format&fit=crop&w=600&q=80"
+                  alt="Heat Pump Ductless"
+                />
+              </div>
+              <div class="card-body">
+                <h3>Ductless Mini-Split Systems</h3>
+                <p
+                  style="
+                    color: var(--slate-light);
+                    font-size: 0.9rem;
+                    margin: 10px 0;
+                  "
+                >
+                  Individual room climate control with up to 25 SEER2 ultra
+                  efficiency rating.
+                </p>
+                <strong
+                  style="
+                    color: var(--cool-blue);
+                    font-size: 1.1rem;
+                    margin-bottom: 15px;
+                  "
+                  >Install from $1,499</strong
+                >
+                <button
+                  class="btn btn-outline"
+                  style="width: 100%"
+                  onclick="openBookingModal('Mini-Split Install')"
+                >
+                  Explore Mini-Splits
+                </button>
+              </div>
+            </div>
+
+            <div class="photo-card">
+              <div class="card-img-wrap">
+                <img
+                  src="https://images.unsplash.com/photo-1584622650111-993a426fbf0a?auto=format&fit=crop&w=600&q=80"
+                  alt="Air Duct Cleaning"
+                />
+              </div>
+              <div class="card-body">
+                <h3>Duct Cleaning & Sanitization</h3>
+                <p
+                  style="
+                    color: var(--slate-light);
+                    font-size: 0.9rem;
+                    margin: 10px 0;
+                  "
+                >
+                  HEPA negative pressure vacuuming & antimicrobial fogging to
+                  eliminate mold & dust.
+                </p>
+                <strong
+                  style="
+                    color: var(--cool-blue);
+                    font-size: 1.1rem;
+                    margin-bottom: 15px;
+                  "
+                  >Full Clean: $299</strong
+                >
+                <button
+                  class="btn btn-outline"
+                  style="width: 100%"
+                  onclick="openBookingModal('Duct Sanitization')"
+                >
+                  Book Duct Care
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+      <!-- WHY HOMEOWNERS CHOOSE US -->
+      <section class="section-padding bg-light">
+        <div class="container">
+          <div class="section-header">
+            <span class="pill-tag">Trusted HVAC Experts</span>
+            <h2>Why Thousands of Homeowners Choose AeroClimate</h2>
+            <p>
+              We don't just repair HVAC systems—we help families enjoy
+              healthier, more comfortable homes while lowering energy costs.
+            </p>
+          </div>
+
+          <div class="grid-4">
+            <div class="photo-card" style="padding: 35px; text-align: center">
+              <i
+                class="fa-solid fa-bolt"
+                style="
+                  font-size: 48px;
+                  color: var(--cool-blue);
+                  margin-bottom: 20px;
+                "
+              ></i>
+
+              <h3>Same-Day Service</h3>
+
+              <p style="color: var(--slate-light); margin-top: 15px">
+                Emergency technicians available every day with fully stocked
+                service vehicles ready to repair most systems on the first
+                visit.
+              </p>
+            </div>
+
+            <div class="photo-card" style="padding: 35px; text-align: center">
+              <i
+                class="fa-solid fa-shield-halved"
+                style="
+                  font-size: 48px;
+                  color: var(--flame-red);
+                  margin-bottom: 20px;
+                "
+              ></i>
+
+              <h3>Licensed & Insured</h3>
+
+              <p style="color: var(--slate-light); margin-top: 15px">
+                EPA Certified technicians following the latest safety standards
+                with workmanship guaranteed on every installation.
+              </p>
+            </div>
+
+            <div class="photo-card" style="padding: 35px; text-align: center">
+              <i
+                class="fa-solid fa-money-bill-wave"
+                style="font-size: 48px; color: #16a34a; margin-bottom: 20px"
+              ></i>
+
+              <h3>Upfront Pricing</h3>
+
+              <p style="color: var(--slate-light); margin-top: 15px">
+                You'll know the complete price before any work begins. No hidden
+                fees. No surprise invoices.
+              </p>
+            </div>
+
+            <div class="photo-card" style="padding: 35px; text-align: center">
+              <i
+                class="fa-solid fa-award"
+                style="
+                  font-size: 48px;
+                  color: var(--amber-accent);
+                  margin-bottom: 20px;
+                "
+              ></i>
+
+              <h3>100% Satisfaction</h3>
+
+              <p style="color: var(--slate-light); margin-top: 15px">
+                If you're not completely satisfied, we'll make it right. That's
+                our promise to every customer.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+      <!-- OUR SERVICE PROCESS -->
+      <section class="section-padding bg-white">
+        <div class="container">
+          <div class="section-header">
+            <span class="pill-tag">Simple Process</span>
+            <h2>Getting Your HVAC Fixed Is Easy</h2>
+            <p>
+              From your first phone call to final testing, we make every step
+              quick, transparent and stress-free.
+            </p>
+          </div>
+
+          <div class="grid-4">
+            <div class="photo-card" style="padding: 30px; text-align: center">
+              <div
+                style="
+                  width: 70px;
+                  height: 70px;
+                  background: var(--cool-blue);
+                  color: white;
+                  border-radius: 50%;
+                  display: flex;
+                  align-items: center;
+                  justify-content: center;
+                  font-size: 28px;
+                  font-weight: 700;
+                  margin: auto;
+                "
+              >
+                1
+              </div>
+
+              <h3 style="margin-top: 20px">Book Service</h3>
+
+              <p style="color: var(--slate-light)">
+                Call us or schedule online in less than two minutes.
+              </p>
+            </div>
+
+            <div class="photo-card" style="padding: 30px; text-align: center">
+              <div
+                style="
+                  width: 70px;
+                  height: 70px;
+                  background: var(--cool-blue);
+                  color: white;
+                  border-radius: 50%;
+                  display: flex;
+                  align-items: center;
+                  justify-content: center;
+                  font-size: 28px;
+                  font-weight: 700;
+                  margin: auto;
+                "
+              >
+                2
+              </div>
+
+              <h3 style="margin-top: 20px">Professional Inspection</h3>
+
+              <p style="color: var(--slate-light)">
+                Our technician performs a complete diagnostic before any
+                repairs.
+              </p>
+            </div>
+
+            <div class="photo-card" style="padding: 30px; text-align: center">
+              <div
+                style="
+                  width: 70px;
+                  height: 70px;
+                  background: var(--cool-blue);
+                  color: white;
+                  border-radius: 50%;
+                  display: flex;
+                  align-items: center;
+                  justify-content: center;
+                  font-size: 28px;
+                  font-weight: 700;
+                  margin: auto;
+                "
+              >
+                3
+              </div>
+
+              <h3 style="margin-top: 20px">Approve Quote</h3>
+
+              <p style="color: var(--slate-light)">
+                You'll receive a fixed upfront price before work begins.
+              </p>
+            </div>
+
+            <div class="photo-card" style="padding: 30px; text-align: center">
+              <div
+                style="
+                  width: 70px;
+                  height: 70px;
+                  background: var(--cool-blue);
+                  color: white;
+                  border-radius: 50%;
+                  display: flex;
+                  align-items: center;
+                  justify-content: center;
+                  font-size: 28px;
+                  font-weight: 700;
+                  margin: auto;
+                "
+              >
+                4
+              </div>
+
+              <h3 style="margin-top: 20px">Enjoy Comfort</h3>
+
+              <p style="color: var(--slate-light)">
+                We test everything thoroughly before leaving your home.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+      <!-- Us vs The Other Guys Table -->
+      <section class="section-padding bg-light">
+        <div class="container">
+          <div class="section-header">
+            <span class="pill-tag">Why AeroClimate</span>
+            <h2>AeroClimate Standard vs Competitors</h2>
+          </div>
+
+          <table class="comparison-table">
+            <thead>
+              <tr>
+                <th>Performance Standard</th>
+                <th>AeroClimate Pro</th>
+                <th>Average Local Contractor</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><strong>EPA 608 Universal Certification</strong></td>
+                <td>
+                  <i class="fa-solid fa-circle-check"></i> 100% Certified
+                  Technicians
+                </td>
+                <td>
+                  <i class="fa-circle-xmark fa-solid"></i> Uncertified helpers
+                </td>
+              </tr>
+              <tr>
+                <td><strong>Upfront SEER2 Efficiency Calculation</strong></td>
+                <td>
+                  <i class="fa-solid fa-circle-check"></i> Exact Energy Savings
+                  Estimate
+                </td>
+                <td>
+                  <i class="fa-circle-xmark fa-solid"></i> Guesswork pricing
+                </td>
+              </tr>
+              <tr>
+                <td><strong>24/7 Midnight Emergency Response</strong></td>
+                <td>
+                  <i class="fa-solid fa-circle-check"></i> 26-Minute average
+                  dispatch
+                </td>
+                <td>
+                  <i class="fa-circle-xmark fa-solid"></i> Answering machine
+                </td>
+              </tr>
+              <tr>
+                <td><strong>10-Year Parts & Labor Guarantee</strong></td>
+                <td>
+                  <i class="fa-solid fa-circle-check"></i> Full Equipment
+                  Replacement Assurance
+                </td>
+                <td>
+                  <i class="fa-circle-xmark fa-solid"></i> 1 Year or Limited
+                </td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <!-- FAQs -->
+      <section class="section-padding bg-white">
+        <div class="container" style="max-width: 850px">
+          <div class="section-header">
+            <span class="pill-tag">FAQ</span>
+            <h2>Frequently Asked Questions</h2>
+          </div>
+
+          <div class="faq-card active" onclick="toggleFaq(this)">
+            <div class="faq-head">
+              How often should I replace my HVAC air filters?
+              <i class="fa-solid fa-chevron-down"></i>
+            </div>
+            <div class="faq-body">
+              Standard 1-inch pleated filters should be replaced every 60 to 90
+              days. Homes with pets or allergy sufferers should change them
+              every 30 days.
+            </div>
+          </div>
+
+          <div class="faq-card" onclick="toggleFaq(this)">
+            <div class="faq-head">
+              What is SEER2 and why does it matter?
+              <i class="fa-solid fa-chevron-down"></i>
+            </div>
+            <div class="faq-body">
+              SEER2 (Seasonal Energy Efficiency Ratio 2) measures how
+              efficiently an AC unit cools your home. Upgrading from a 10 SEER
+              to an 18 SEER2 unit can cut cooling electricity costs by up to
+              45%.
+            </div>
+          </div>
+        </div>
+      </section>
+    </div>
+
+    <!-- =================================================================== -->
+    <!-- PAGE 2: AC & HEATING SERVICES & RATES (`#services`)               -->
+    <!-- =================================================================== -->
+    <div id="services" class="page-view">
+      <section class="section-padding bg-light">
+        <div class="container">
+          <div class="section-header">
+            <span class="pill-tag">Fixed Flat Rates</span>
+            <h2>AC & Heating Services & Rates</h2>
+            <p>
+              No hourly surprises. You review and approve the exact quote before
+              work begins.
+            </p>
+          </div>
+
+          <div class="grid-3" style="margin-bottom: 50px">
+            <div class="photo-card">
+              <div class="card-img-wrap">
+                <img
+                  src="https://images.unsplash.com/photo-1621905250708-08b45d6a269e?auto=format&fit=crop&w=600&q=80"
+                  alt="AC Tune-Up"
+                />
+              </div>
+              <div class="card-body">
+                <h3>21-Point AC Maintenance Tune</h3>
+                <p style="color: var(--slate-light); font-size: 0.9rem">
+                  Refrigerant check, motor amp test, drain line blow-out, and
+                  coil wash.
+                </p>
+                <div
+                  style="
+                    background: #f1f5f9;
+                    padding: 12px;
+                    border-radius: 8px;
+                    margin: 15px 0;
+                    font-weight: 700;
+                    color: var(--navy-dark);
+                  "
+                >
+                  Flat Rate: $79 Special
+                </div>
+                <button
+                  class="btn btn-blue"
+                  style="width: 100%"
+                  onclick="openBookingModal('AC 21-Point Tune')"
+                >
+                  Schedule AC Tune
+                </button>
+              </div>
+            </div>
+
+            <div class="photo-card">
+              <div class="card-img-wrap">
+                <img
+                  src="https://images.unsplash.com/photo-1505798577917-a65157d3320a?auto=format&fit=crop&w=600&q=80"
+                  alt="Furnace Replacement"
+                />
+              </div>
+              <div class="card-body">
+                <h3>High-Efficiency Furnace Replacement</h3>
+                <p style="color: var(--slate-light); font-size: 0.9rem">
+                  Removal of old furnace, installation of 96% AFUE gas or
+                  electric heating unit.
+                </p>
+                <div
+                  style="
+                    background: #f1f5f9;
+                    padding: 12px;
+                    border-radius: 8px;
+                    margin: 15px 0;
+                    font-weight: 700;
+                    color: var(--navy-dark);
+                  "
+                >
+                  Installation: $1,899 - $3,499
+                </div>
+                <button
+                  class="btn btn-blue"
+                  style="width: 100%"
+                  onclick="openBookingModal('Furnace Install')"
+                >
+                  Get Furnace Quote
+                </button>
+              </div>
+            </div>
+
+            <div class="photo-card">
+              <div class="card-img-wrap">
+                <img
+                  src="https://images.unsplash.com/photo-1563453392212-326f5e854473?auto=format&fit=crop&w=600&q=80"
+                  alt="Smart Thermostat"
+                />
+              </div>
+              <div class="card-body">
+                <h3>Smart Thermostat & Zoning</h3>
+                <p style="color: var(--slate-light); font-size: 0.9rem">
+                  Ecobee or Nest installation with multi-zone dampening
+                  calibration.
+                </p>
+                <div
+                  style="
+                    background: #f1f5f9;
+                    padding: 12px;
+                    border-radius: 8px;
+                    margin: 15px 0;
+                    font-weight: 700;
+                    color: var(--navy-dark);
+                  "
+                >
+                  Flat Rate: $199 - $349
+                </div>
+                <button
+                  class="btn btn-blue"
+                  style="width: 100%"
+                  onclick="openBookingModal('Smart Thermostat')"
+                >
+                  Book Thermostat Install
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+        <section class="section-padding bg-light">
+          <div class="container">
+            <div class="section-header">
+              <span class="pill-tag">Repair Guide</span>
+              <h2>Should You Repair Or Replace Your HVAC System?</h2>
+            </div>
+
+            <table class="comparison-table">
+              <thead>
+                <tr>
+                  <th>Situation</th>
+                  <th>Repair Recommended</th>
+                  <th>Replacement Recommended</th>
+                </tr>
+              </thead>
+
+              <tbody>
+                <tr>
+                  <td>System Age</td>
+                  <td>Less than 10 years</td>
+                  <td>15+ years old</td>
+                </tr>
+
+                <tr>
+                  <td>Repair Cost</td>
+                  <td>Minor component failure</td>
+                  <td>Over 50% of replacement cost</td>
+                </tr>
+
+                <tr>
+                  <td>Energy Bills</td>
+                  <td>Normal utility bills</td>
+                  <td>Continuously increasing costs</td>
+                </tr>
+
+                <tr>
+                  <td>Breakdowns</td>
+                  <td>First repair in years</td>
+                  <td>Multiple repairs every season</td>
+                </tr>
+
+                <tr>
+                  <td>Efficiency</td>
+                  <td>Still cooling effectively</td>
+                  <td>Poor airflow and uneven temperatures</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </section>
+
+        <section class="section-padding bg-white">
+          <div class="container">
+            <div class="section-header">
+              <span class="pill-tag">All Major Brands</span>
+              <h2>We Repair & Install All Leading HVAC Brands</h2>
+
+              <p>
+                Our technicians are trained to service residential and
+                commercial systems from the industry's most trusted
+                manufacturers.
+              </p>
+            </div>
+
+            <div class="grid-4">
+              <div class="photo-card" style="padding: 35px; text-align: center">
+                <h3>Carrier</h3>
+                <p style="color: var(--slate-light)">
+                  Repairs, maintenance and new installations.
+                </p>
+              </div>
+
+              <div class="photo-card" style="padding: 35px; text-align: center">
+                <h3>Trane</h3>
+                <p style="color: var(--slate-light)">
+                  High efficiency heat pumps and AC systems.
+                </p>
+              </div>
+
+              <div class="photo-card" style="padding: 35px; text-align: center">
+                <h3>Lennox</h3>
+                <p style="color: var(--slate-light)">
+                  Complete diagnostics and replacements.
+                </p>
+              </div>
+
+              <div class="photo-card" style="padding: 35px; text-align: center">
+                <h3>Goodman</h3>
+                <p style="color: var(--slate-light)">
+                  Affordable repairs with genuine parts.
+                </p>
+              </div>
+
+              <div class="photo-card" style="padding: 35px; text-align: center">
+                <h3>Rheem</h3>
+                <p style="color: var(--slate-light)">
+                  Residential heating and cooling specialists.
+                </p>
+              </div>
+
+              <div class="photo-card" style="padding: 35px; text-align: center">
+                <h3>York</h3>
+                <p style="color: var(--slate-light)">
+                  Complete service and preventative maintenance.
+                </p>
+              </div>
+
+              <div class="photo-card" style="padding: 35px; text-align: center">
+                <h3>American Standard</h3>
+                <p style="color: var(--slate-light)">
+                  Factory-standard repairs and installations.
+                </p>
+              </div>
+
+              <div class="photo-card" style="padding: 35px; text-align: center">
+                <h3>Daikin</h3>
+                <p style="color: var(--slate-light)">
+                  Mini-splits and inverter systems.
+                </p>
+              </div>
+            </div>
+          </div>
+        </section>
+      </section>
+    </div>
+
+    <!-- =================================================================== -->
+    <!-- PAGE 3: HVAC COST & SEER2 ESTIMATOR (`#estimator`)                  -->
+    <!-- =================================================================== -->
+    <div id="estimator" class="page-view">
+      <section class="section-padding bg-white">
+        <div class="container" style="max-width: 900px">
+          <div class="section-header">
+            <span class="pill-tag">System Estimator</span>
+            <h2>HVAC Cost & SEER2 Savings Estimator</h2>
+            <p>
+              Get a real-time price range for system replacements and repairs.
+            </p>
+          </div>
+
+          <div class="calc-box">
+            <div style="margin-bottom: 25px">
+              <label style="font-weight: 700">1. System Equipment Type</label>
+              <div class="calc-pill-group">
+                <div
+                  class="calc-pill active"
+                  onclick="setCalc('type', 'ac', this)"
+                >
+                  Central AC Unit
+                </div>
+                <div
+                  class="calc-pill"
+                  onclick="setCalc('type', 'furnace', this)"
+                >
+                  Gas Furnace
+                </div>
+                <div
+                  class="calc-pill"
+                  onclick="setCalc('type', 'heatpump', this)"
+                >
+                  Heat Pump
+                </div>
+                <div
+                  class="calc-pill"
+                  onclick="setCalc('type', 'minisplit', this)"
+                >
+                  Ductless Mini-Split
+                </div>
+              </div>
+            </div>
+
+            <div style="margin-bottom: 25px">
+              <label style="font-weight: 700">2. Home Square Footage</label>
+              <div class="calc-pill-group">
+                <div
+                  class="calc-pill active"
+                  onclick="setCalc('size', 'small', this)"
+                >
+                  Up to 1,500 sq ft
+                </div>
+                <div
+                  class="calc-pill"
+                  onclick="setCalc('size', 'medium', this)"
+                >
+                  1,500 - 2,500 sq ft
+                </div>
+                <div class="calc-pill" onclick="setCalc('size', 'large', this)">
+                  2,500+ sq ft
+                </div>
+              </div>
+            </div>
+
+            <div style="margin-bottom: 25px">
+              <label style="font-weight: 700"
+                >3. Efficiency Rating (SEER2)</label
+              >
+              <div class="calc-pill-group">
+                <div
+                  class="calc-pill active"
+                  onclick="setCalc('seer', 'standard', this)"
+                >
+                  14 SEER2 (Standard)
+                </div>
+                <div class="calc-pill" onclick="setCalc('seer', 'high', this)">
+                  18 SEER2 (High Efficiency)
+                </div>
+                <div class="calc-pill" onclick="setCalc('seer', 'ultra', this)">
+                  22+ SEER2 (Ultra Inverter)
+                </div>
+              </div>
+            </div>
+
+            <div
+              style="
+                background: var(--navy-dark);
+                color: white;
+                padding: 30px;
+                border-radius: var(--radius-md);
+                margin-top: 30px;
+                display: flex;
+                justify-content: space-between;
+                align-items: center;
+                flex-wrap: wrap;
+                gap: 20px;
+              "
+            >
+              <div>
+                <span style="color: #94a3b8; font-size: 0.9rem"
+                  >Estimated System Range:</span
+                >
+                <div
+                  style="
+                    font-size: 3.2rem;
+                    font-weight: 800;
+                    color: var(--cool-blue);
+                  "
+                >
+                  $<span id="calcTotal">2,499</span>
+                </div>
+              </div>
+              <button
+                class="btn btn-red"
+                onclick="openBookingModal('Locked System Estimate')"
+              >
+                Lock In Estimate
+              </button>
+            </div>
+          </div>
+        </div>
+        <section class="section-padding bg-white">
+          <div class="container">
+            <div class="section-header">
+              <span class="pill-tag">Our Process</span>
+              <h2>What Happens During Your Service Appointment</h2>
+              <p>
+                Every repair follows a detailed inspection and testing process
+                to ensure your system operates safely and efficiently.
+              </p>
+            </div>
+
+            <div class="grid-4">
+              <div class="photo-card" style="padding: 30px">
+                <h3>System Inspection</h3>
+                <p style="color: var(--slate-light); margin-top: 15px">
+                  Our technician performs a complete inspection of your HVAC
+                  system including electrical components, refrigerant levels,
+                  thermostat operation, blower motor, evaporator coil,
+                  condenser, and airflow.
+                </p>
+              </div>
+
+              <div class="photo-card" style="padding: 30px">
+                <h3>Accurate Diagnosis</h3>
+                <p style="color: var(--slate-light); margin-top: 15px">
+                  Using professional diagnostic equipment, we identify the exact
+                  cause of the problem instead of replacing unnecessary parts.
+                </p>
+              </div>
+
+              <div class="photo-card" style="padding: 30px">
+                <h3>Upfront Quote</h3>
+                <p style="color: var(--slate-light); margin-top: 15px">
+                  You'll receive a fixed price before work begins. No hidden
+                  labor charges, hourly surprises or unexpected fees.
+                </p>
+              </div>
+
+              <div class="photo-card" style="padding: 30px">
+                <h3>Performance Testing</h3>
+                <p style="color: var(--slate-light); margin-top: 15px">
+                  After repairs we test airflow, cooling performance, heating
+                  output and system efficiency before leaving your property.
+                </p>
+              </div>
+            </div>
+          </div>
+        </section>
+      </section>
+    </div>
+
+    <!-- =================================================================== -->
+    <!-- PAGE 4: INDOOR AIR QUALITY & DUCT CARE (`#air-quality`)             -->
+    <!-- =================================================================== -->
+    <div id="air-quality" class="page-view">
+      <section class="section-padding bg-light">
+        <div class="container">
+          <div class="section-header">
+            <span class="pill-tag">Clean Air Tech</span>
+            <h2>Indoor Air Quality & Duct Care</h2>
+            <p>
+              Eliminate 99.9% of dust, mold spores, bacteria, and allergens in
+              your home.
+            </p>
+          </div>
+
+          <div class="grid-3">
+            <div class="photo-card">
+              <div class="card-img-wrap">
+                <img
+                  src="https://images.unsplash.com/photo-1584622650111-993a426fbf0a?auto=format&fit=crop&w=600&q=80"
+                  alt="UV Purifier"
+                />
+              </div>
+              <div class="card-body">
+                <h3>UV Germicidal Light Scrubbers</h3>
+                <p style="color: var(--slate-light); font-size: 0.9rem">
+                  Mounted inside air handlers to sterilize virus particles and
+                  mold on coils.
+                </p>
+                <button
+                  class="btn btn-outline"
+                  style="width: 100%; margin-top: 15px"
+                  onclick="openBookingModal('UV Light Purifier')"
+                >
+                  Install UV Scrubbers
+                </button>
+              </div>
+            </div>
+
+            <div class="photo-card">
+              <div class="card-img-wrap">
+                <img
+                  src="https://images.unsplash.com/photo-1585421514738-01798e348b17?auto=format&fit=crop&w=600&q=80"
+                  alt="Whole Home HEPA"
+                />
+              </div>
+              <div class="card-body">
+                <h3>Whole-Home Whole Dehumidification</h3>
+                <p style="color: var(--slate-light); font-size: 0.9rem">
+                  Maintains ideal 45% humidity levels to prevent sticky indoor
+                  air & dust mites.
+                </p>
+                <button
+                  class="btn btn-outline"
+                  style="width: 100%; margin-top: 15px"
+                  onclick="openBookingModal('Whole Dehumidifier')"
+                >
+                  Explore Dehumidifiers
+                </button>
+              </div>
+            </div>
+
+            <div class="photo-card">
+              <div class="card-img-wrap">
+                <img
+                  src="https://images.unsplash.com/photo-1563453392212-326f5e854473?auto=format&fit=crop&w=600&q=80"
+                  alt="Air Duct Cleaning"
+                />
+              </div>
+              <div class="card-body">
+                <h3>Negative-Pressure Duct Cleaning</h3>
+                <p style="color: var(--slate-light); font-size: 0.9rem">
+                  Deep rotary brush vacuuming followed by botanical
+                  antimicrobial misting.
+                </p>
+                <button
+                  class="btn btn-blue"
+                  style="width: 100%; margin-top: 15px"
+                  onclick="openBookingModal('Duct Cleaning Service')"
+                >
+                  Book Duct Clean
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+        <section class="section-padding bg-white">
+          <div class="container">
+            <div class="section-header">
+              <span class="pill-tag">Warning Signs</span>
+              <h2>Is Your Indoor Air Making Your Family Sick?</h2>
+
+              <p>
+                Most homeowners never realize their HVAC system is circulating
+                dust, allergens and bacteria throughout the house every day.
+              </p>
+            </div>
+
+            <div class="grid-4">
+              <div class="photo-card" style="padding: 30px">
+                <h3>🤧 Constant Allergies</h3>
+                <p style="margin-top: 15px; color: var(--slate-light)">
+                  Sneezing, itchy eyes and congestion can often be caused by
+                  dirty ductwork rather than outdoor pollen.
+                </p>
+              </div>
+
+              <div class="photo-card" style="padding: 30px">
+                <h3>😷 Dust Everywhere</h3>
+                <p style="margin-top: 15px; color: var(--slate-light)">
+                  Furniture becomes dusty just days after cleaning because your
+                  ducts keep circulating contaminants.
+                </p>
+              </div>
+
+              <div class="photo-card" style="padding: 30px">
+                <h3>👃 Bad Odors</h3>
+                <p style="margin-top: 15px; color: var(--slate-light)">
+                  Persistent musty smells often indicate mold growth inside
+                  ductwork or the evaporator coil.
+                </p>
+              </div>
+
+              <div class="photo-card" style="padding: 30px">
+                <h3>💨 Weak Airflow</h3>
+                <p style="margin-top: 15px; color: var(--slate-light)">
+                  Blocked vents and dirty ducts force your HVAC system to work
+                  harder while reducing comfort.
+                </p>
+              </div>
+            </div>
+          </div>
+        </section>
+        <section class="section-padding bg-light">
+          <div class="container">
+            <div class="section-header">
+              <span class="pill-tag">Benefits</span>
+
+              <h2>Cleaner Air Means A Healthier Home</h2>
+            </div>
+
+            <div class="grid-2">
+              <div>
+                <h3>Improve Your Family's Health</h3>
+
+                <p style="margin: 20px 0; color: var(--slate-light)">
+                  Cleaner indoor air can reduce allergy symptoms, asthma
+                  triggers, dust accumulation and airborne bacteria while
+                  creating a healthier living environment.
+                </p>
+
+                <ul style="display: flex; flex-direction: column; gap: 15px">
+                  <li>✔ Less dust around your home</li>
+
+                  <li>✔ Better airflow in every room</li>
+
+                  <li>✔ Reduced allergy symptoms</li>
+
+                  <li>✔ Eliminate unpleasant odors</li>
+
+                  <li>✔ Lower HVAC energy consumption</li>
+
+                  <li>✔ Longer equipment lifespan</li>
+                </ul>
+              </div>
+
+              <div>
+                <img
+                  src="https://images.unsplash.com/photo-1505693416388-ac5ce068fe85?auto=format&fit=crop&w=900&q=80"
+                  style="border-radius: 20px; box-shadow: var(--shadow-hover)"
+                />
+              </div>
+            </div>
+          </div>
+        </section>
+        <section class="section-padding bg-white">
+          <div class="container">
+            <div class="section-header">
+              <span class="pill-tag">Professional Cleaning</span>
+
+              <h2>Our Complete Duct Cleaning Process</h2>
+            </div>
+
+            <div class="grid-3">
+              <div class="photo-card" style="padding: 30px">
+                <h3>1. Full Inspection</h3>
+                <p style="color: var(--slate-light); margin-top: 15px">
+                  We inspect your HVAC system using cameras to identify buildup,
+                  mold and damaged duct sections.
+                </p>
+              </div>
+
+              <div class="photo-card" style="padding: 30px">
+                <h3>2. Protect Your Home</h3>
+                <p style="color: var(--slate-light); margin-top: 15px">
+                  Floors and furniture are protected before any equipment is
+                  brought inside.
+                </p>
+              </div>
+
+              <div class="photo-card" style="padding: 30px">
+                <h3>3. Powerful Vacuum System</h3>
+                <p style="color: var(--slate-light); margin-top: 15px">
+                  Industrial negative-pressure equipment removes years of
+                  accumulated debris.
+                </p>
+              </div>
+
+              <div class="photo-card" style="padding: 30px">
+                <h3>4. Rotary Brush Cleaning</h3>
+                <p style="color: var(--slate-light); margin-top: 15px">
+                  Specialized brushes loosen stubborn dirt from every section of
+                  ductwork.
+                </p>
+              </div>
+
+              <div class="photo-card" style="padding: 30px">
+                <h3>5. Sanitization</h3>
+                <p style="color: var(--slate-light); margin-top: 15px">
+                  EPA-approved antimicrobial treatments eliminate bacteria and
+                  mold spores.
+                </p>
+              </div>
+
+              <div class="photo-card" style="padding: 30px">
+                <h3>6. Final Airflow Test</h3>
+                <p style="color: var(--slate-light); margin-top: 15px">
+                  We verify airflow and system performance before completing the
+                  job.
+                </p>
+              </div>
+            </div>
+          </div>
+        </section>
+        <section class="section-padding bg-light">
+          <div class="container">
+            <div class="section-header">
+              <span class="pill-tag">Air Purification</span>
+
+              <h2>Advanced Indoor Air Solutions</h2>
+            </div>
+
+            <div class="grid-4">
+              <div class="photo-card" style="padding: 30px; text-align: center">
+                <h3>HEPA Filters</h3>
+                <p style="color: var(--slate-light); margin-top: 15px">
+                  Capture microscopic dust, pollen and allergens.
+                </p>
+              </div>
+
+              <div class="photo-card" style="padding: 30px; text-align: center">
+                <h3>UV Lights</h3>
+                <p style="color: var(--slate-light); margin-top: 15px">
+                  Destroy bacteria, mold spores and airborne viruses.
+                </p>
+              </div>
+
+              <div class="photo-card" style="padding: 30px; text-align: center">
+                <h3>Whole Home Humidifiers</h3>
+                <p style="color: var(--slate-light); margin-top: 15px">
+                  Maintain comfortable humidity during dry winter months.
+                </p>
+              </div>
+
+              <div class="photo-card" style="padding: 30px; text-align: center">
+                <h3>Dehumidifiers</h3>
+                <p style="color: var(--slate-light); margin-top: 15px">
+                  Reduce excess moisture and prevent mold growth.
+                </p>
+              </div>
+            </div>
+          </div>
+        </section>
+        <section class="section-padding bg-white">
+          <div class="container" style="max-width: 900px">
+            <div class="section-header">
+              <span class="pill-tag">Frequently Asked Questions</span>
+
+              <h2>Indoor Air Quality FAQ</h2>
+            </div>
+
+            <div class="faq-card active" onclick="toggleFaq(this)">
+              <div class="faq-head">
+                How often should air ducts be cleaned?
+                <i class="fa-solid fa-chevron-down"></i>
+              </div>
+              <div class="faq-body">
+                Most homes benefit from professional duct cleaning every 3–5
+                years, or sooner if pets, renovations or allergies are involved.
+              </div>
+            </div>
+
+            <div class="faq-card" onclick="toggleFaq(this)">
+              <div class="faq-head">
+                Do UV lights really work?
+                <i class="fa-solid fa-chevron-down"></i>
+              </div>
+              <div class="faq-body">
+                Yes. UV germicidal lights help reduce bacteria, mold and
+                microbial growth on HVAC coils when professionally installed.
+              </div>
+            </div>
+
+            <div class="faq-card" onclick="toggleFaq(this)">
+              <div class="faq-head">
+                Can duct cleaning reduce allergies?
+                <i class="fa-solid fa-chevron-down"></i>
+              </div>
+              <div class="faq-body">
+                Removing accumulated dust and allergens can improve indoor air
+                quality and help reduce allergy symptoms for many homeowners.
+              </div>
+            </div>
+          </div>
+        </section>
+      </section>
+    </div>
+
+    <!-- =================================================================== -->
+    <!-- PAGE 5: 24/7 EMERGENCY DISPATCH (`#emergency`)                     -->
+    <!-- =================================================================== -->
+    <div id="emergency" class="page-view">
+      <section class="section-padding bg-light">
+        <div class="container">
+          <div class="section-header">
+            <span
+              class="pill-tag"
+              style="background: #fee2e2; color: #dc2626; border-color: #fca5a5"
+              >Immediate Priority</span
+            >
+            <h2>24/7 Emergency HVAC Dispatch</h2>
+            <p>
+              Extreme temperatures can cause health risks. Our emergency trucks
+              are rolling now.
+            </p>
+          </div>
+
+          <div
+            style="
+              background: linear-gradient(135deg, #881337, var(--flame-red));
+              color: white;
+              padding: 40px;
+              border-radius: var(--radius-lg);
+              text-align: center;
+              margin-bottom: 50px;
+            "
+          >
+            <i
+              class="fa-solid fa-headset"
+              style="font-size: 3.5rem; margin-bottom: 15px"
+            ></i>
+            <h2 style="font-size: 2.5rem; font-weight: 800">
+              Emergency Hotline: (800) 555-AERO
+            </h2>
+            <p style="font-size: 1.1rem; margin-top: 10px">
+              Dispatch Status:
+              <span style="color: #4ade80; font-weight: 800"
+                >ACTIVE (12 Mobile Units Dispatched)</span
+              >
+            </p>
+            <button
+              class="btn btn-red"
+              style="
+                margin-top: 25px;
+                background: white;
+                color: var(--flame-red);
+              "
+              onclick="openBookingModal('24/7 Emergency HVAC Dispatch')"
+            >
+              Dispatch Technician Now
+            </button>
+          </div>
+
+          <h3 style="text-align: center; margin-bottom: 30px">
+            What To Do While Waiting For The HVAC Tech
+          </h3>
+          <div class="grid-4">
+            <div class="photo-card" style="padding: 25px; text-align: center">
+              <div
+                style="
+                  width: 40px;
+                  height: 40px;
+                  background: var(--cool-light);
+                  color: var(--cool-blue);
+                  border-radius: 50%;
+                  display: flex;
+                  align-items: center;
+                  justify-content: center;
+                  font-weight: 800;
+                  margin: 0 auto 15px;
+                "
+              >
+                1
+              </div>
+              <h4>Turn Off System</h4>
+              <p
+                style="
+                  font-size: 0.85rem;
+                  color: var(--slate-light);
+                  margin-top: 8px;
+                "
+              >
+                If coil is frozen or smelling gas/burning, turn thermostat to
+                OFF immediately.
+              </p>
+            </div>
+
+            <div class="photo-card" style="padding: 25px; text-align: center">
+              <div
+                style="
+                  width: 40px;
+                  height: 40px;
+                  background: var(--cool-light);
+                  color: var(--cool-blue);
+                  border-radius: 50%;
+                  display: flex;
+                  align-items: center;
+                  justify-content: center;
+                  font-weight: 800;
+                  margin: 0 auto 15px;
+                "
+              >
+                2
+              </div>
+              <h4>Check Breaker Box</h4>
+              <p
+                style="
+                  font-size: 0.85rem;
+                  color: var(--slate-light);
+                  margin-top: 8px;
+                "
+              >
+                Ensure heat pump or AC outdoor breaker hasn't tripped due to
+                electrical surge.
+              </p>
+            </div>
+
+            <div class="photo-card" style="padding: 25px; text-align: center">
+              <div
+                style="
+                  width: 40px;
+                  height: 40px;
+                  background: var(--cool-light);
+                  color: var(--cool-blue);
+                  border-radius: 50%;
+                  display: flex;
+                  align-items: center;
+                  justify-content: center;
+                  font-weight: 800;
+                  margin: 0 auto 15px;
+                "
+              >
+                3
+              </div>
+              <h4>Isolate Gas Line</h4>
+              <p
+                style="
+                  font-size: 0.85rem;
+                  color: var(--slate-light);
+                  margin-top: 8px;
+                "
+              >
+                If you smell rotten eggs (gas leak), shut off furnace gas valve
+                and exit premises.
+              </p>
+            </div>
+
+            <div class="photo-card" style="padding: 25px; text-align: center">
+              <div
+                style="
+                  width: 40px;
+                  height: 40px;
+                  background: var(--cool-light);
+                  color: var(--cool-blue);
+                  border-radius: 50%;
+                  display: flex;
+                  align-items: center;
+                  justify-content: center;
+                  font-weight: 800;
+                  margin: 0 auto 15px;
+                "
+              >
+                4
+              </div>
+              <h4>Clear Unit Area</h4>
+              <p
+                style="
+                  font-size: 0.85rem;
+                  color: var(--slate-light);
+                  margin-top: 8px;
+                "
+              >
+                Ensure 3 feet of clear space around indoor air handler & outdoor
+                condenser.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+    </div>
+
+    <!-- =================================================================== -->
+    <!-- PAGE 6: LICENSING, EPA BADGES & WARRANTY (`#about`)               -->
+    <!-- =================================================================== -->
+    <div id="about" class="page-view">
+      <section class="section-padding bg-white">
+        <div class="container">
+          <div class="grid-2" style="margin-bottom: 60px">
+            <div>
+              <span class="pill-tag">EPA Master Standards</span>
+              <h2 style="font-size: 2.5rem; margin: 15px 0">
+                Certified Master HVAC Engineers Since 2008
+              </h2>
+              <p style="color: var(--slate-body); margin-bottom: 20px">
+                AeroClimate was founded on zero-compromise engineering. We
+                strictly use EPA 608 Universal Certified technicians who undergo
+                100+ hours of annual training on eco-refrigerants (R-454B &
+                R-410A).
+              </p>
+              <div style="display: flex; gap: 20px">
+                <div>
+                  <strong style="font-size: 2rem; color: var(--cool-blue)"
+                    >EPA Universal</strong
+                  >
+                  <p style="color: var(--slate-light); font-size: 0.85rem">
+                    License #EPA-882194
+                  </p>
+                </div>
+                <div>
+                  <strong style="font-size: 2rem; color: var(--cool-blue)"
+                    >10-Year Warranty</strong
+                  >
+                  <p style="color: var(--slate-light); font-size: 0.85rem">
+                    Parts & Equipment
+                  </p>
+                </div>
+              </div>
+            </div>
+            <div>
+              <img
+                src="https://images.unsplash.com/photo-1621905251189-08b45d6a269e?auto=format&fit=crop&w=800&q=80"
+                style="
+                  border-radius: var(--radius-lg);
+                  box-shadow: var(--shadow-hover);
+                "
+                alt="HVAC Fleet"
+              />
+            </div>
+          </div>
+
+          <h3 style="text-align: center; margin-bottom: 30px">
+            Meet Our Master Engineers
+          </h3>
+          <div class="grid-3">
+            <div class="photo-card" style="text-align: center">
+              <div class="card-img-wrap" style="height: 240px">
+                <img
+                  src="https://images.unsplash.com/photo-1560250097-0b93528c311a?auto=format&fit=crop&w=400&q=80"
+                  alt="Master Engineer"
+                />
+              </div>
+              <div class="card-body">
+                <h4>Jason Sterling</h4>
+                <p style="color: var(--slate-light); font-size: 0.85rem">
+                  Chief NATE Master Engineer
+                </p>
+              </div>
+            </div>
+
+            <div class="photo-card" style="text-align: center">
+              <div class="card-img-wrap" style="height: 240px">
+                <img
+                  src="https://images.unsplash.com/photo-1622253692010-333f2da6031d?auto=format&fit=crop&w=400&q=80"
+                  alt="Refrigeration Lead"
+                />
+              </div>
+              <div class="card-body">
+                <h4>Marcus Cole</h4>
+                <p style="color: var(--slate-light); font-size: 0.85rem">
+                  Commercial Refrigeration Lead
+                </p>
+              </div>
+            </div>
+
+            <div class="photo-card" style="text-align: center">
+              <div class="card-img-wrap" style="height: 240px">
+                <img
+                  src="https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?auto=format&fit=crop&w=400&q=80"
+                  alt="Dispatch Desk"
+                />
+              </div>
+              <div class="card-body">
+                <h4>Elena Vance</h4>
+                <p style="color: var(--slate-light); font-size: 0.85rem">
+                  Emergency Dispatch Manager
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+        <section class="section-padding bg-light">
+          <div class="container">
+            <div class="section-header">
+              <span class="pill-tag">Professional Standards</span>
+
+              <h2>Industry Certifications You Can Trust</h2>
+
+              <p>
+                Every technician receives continuous training to stay current
+                with modern HVAC technologies, refrigerants and safety
+                regulations.
+              </p>
+            </div>
+
+            <div class="grid-4">
+              <div class="photo-card" style="padding: 35px; text-align: center">
+                <i
+                  class="fa-solid fa-certificate"
+                  style="
+                    font-size: 45px;
+                    color: var(--cool-blue);
+                    margin-bottom: 20px;
+                  "
+                ></i>
+                <h3>EPA 608 Certified</h3>
+                <p style="color: var(--slate-light); margin-top: 15px">
+                  Certified to safely handle refrigerants and environmentally
+                  responsible HVAC systems.
+                </p>
+              </div>
+
+              <div class="photo-card" style="padding: 35px; text-align: center">
+                <i
+                  class="fa-solid fa-award"
+                  style="
+                    font-size: 45px;
+                    color: var(--amber-accent);
+                    margin-bottom: 20px;
+                  "
+                ></i>
+                <h3>NATE Certified</h3>
+                <p style="color: var(--slate-light); margin-top: 15px">
+                  Technicians trained to the highest HVAC performance standards.
+                </p>
+              </div>
+
+              <div class="photo-card" style="padding: 35px; text-align: center">
+                <i
+                  class="fa-solid fa-shield-halved"
+                  style="font-size: 45px; color: #16a34a; margin-bottom: 20px"
+                ></i>
+                <h3>Fully Licensed</h3>
+                <p style="color: var(--slate-light); margin-top: 15px">
+                  Licensed, bonded and insured for complete peace of mind.
+                </p>
+              </div>
+
+              <div class="photo-card" style="padding: 35px; text-align: center">
+                <i
+                  class="fa-solid fa-user-graduate"
+                  style="
+                    font-size: 45px;
+                    color: var(--flame-red);
+                    margin-bottom: 20px;
+                  "
+                ></i>
+                <h3>Continuous Training</h3>
+                <p style="color: var(--slate-light); margin-top: 15px">
+                  More than 100 hours of technical education completed every
+                  year.
+                </p>
+              </div>
+            </div>
+          </div>
+        </section>
+        <section class="section-padding bg-white">
+          <div class="container">
+            <div class="section-header">
+              <span class="pill-tag">Why Choose Us</span>
+
+              <h2>Built On Quality, Honesty & Reliability</h2>
+            </div>
+
+            <div class="grid-3">
+              <div class="photo-card" style="padding: 30px">
+                <h3>18,000+ Systems Serviced</h3>
+                <p style="color: var(--slate-light); margin-top: 15px">
+                  Decades of combined experience servicing residential and
+                  commercial HVAC systems.
+                </p>
+              </div>
+
+              <div class="photo-card" style="padding: 30px">
+                <h3>Transparent Pricing</h3>
+                <p style="color: var(--slate-light); margin-top: 15px">
+                  No hidden fees, surprise invoices or unnecessary repairs.
+                </p>
+              </div>
+
+              <div class="photo-card" style="padding: 30px">
+                <h3>100% Satisfaction</h3>
+                <p style="color: var(--slate-light); margin-top: 15px">
+                  If you're not satisfied, we'll make it right.
+                </p>
+              </div>
+
+              <div class="photo-card" style="padding: 30px">
+                <h3>Latest Equipment</h3>
+                <p style="color: var(--slate-light); margin-top: 15px">
+                  Professional diagnostic tools ensure fast and accurate
+                  repairs.
+                </p>
+              </div>
+
+              <div class="photo-card" style="padding: 30px">
+                <h3>Emergency Service</h3>
+                <p style="color: var(--slate-light); margin-top: 15px">
+                  24/7 response for heating and cooling emergencies.
+                </p>
+              </div>
+
+              <div class="photo-card" style="padding: 30px">
+                <h3>Quality Guaranteed</h3>
+                <p style="color: var(--slate-light); margin-top: 15px">
+                  Every repair is tested before our technicians leave your home.
+                </p>
+              </div>
+            </div>
+          </div>
+        </section>
+        <section class="section-padding bg-light">
+          <div class="container">
+            <div class="section-header">
+              <span class="pill-tag">Warranty</span>
+
+              <h2>Industry-Leading Warranty Protection</h2>
+            </div>
+
+            <table class="comparison-table">
+              <thead>
+                <tr>
+                  <th>Coverage</th>
+
+                  <th>Included</th>
+                </tr>
+              </thead>
+
+              <tbody>
+                <tr>
+                  <td>Parts Warranty</td>
+
+                  <td>Up to 10 Years</td>
+                </tr>
+
+                <tr>
+                  <td>Labor Warranty</td>
+
+                  <td>Up to 2 Years</td>
+                </tr>
+
+                <tr>
+                  <td>Equipment Replacement</td>
+
+                  <td>Available on qualifying systems</td>
+                </tr>
+
+                <tr>
+                  <td>Emergency Repairs</td>
+
+                  <td>Covered under selected plans</td>
+                </tr>
+
+                <tr>
+                  <td>Maintenance Plans</td>
+
+                  <td>Extended warranty eligibility</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </section>
+        <section class="section-padding bg-white">
+          <div class="container">
+            <div class="section-header">
+              <span class="pill-tag">Our Journey</span>
+
+              <h2>Growing With Our Community</h2>
+            </div>
+
+            <div class="grid-4">
+              <div class="photo-card" style="padding: 30px; text-align: center">
+                <h2 style="color: var(--cool-blue)">2008</h2>
+                <p>Company founded with one service truck.</p>
+              </div>
+
+              <div class="photo-card" style="padding: 30px; text-align: center">
+                <h2 style="color: var(--cool-blue)">2014</h2>
+                <p>Expanded into commercial HVAC services.</p>
+              </div>
+
+              <div class="photo-card" style="padding: 30px; text-align: center">
+                <h2 style="color: var(--cool-blue)">2020</h2>
+                <p>Reached 10,000 completed service calls.</p>
+              </div>
+
+              <div class="photo-card" style="padding: 30px; text-align: center">
+                <h2 style="color: var(--cool-blue)">Today</h2>
+                <p>Serving thousands of homeowners every year.</p>
+              </div>
+            </div>
+          </div>
+        </section>
+        <section class="section-padding bg-light">
+          <div class="container" style="max-width: 900px">
+            <div class="section-header">
+              <span class="pill-tag">FAQ</span>
+
+              <h2>Frequently Asked Questions</h2>
+            </div>
+
+            <div class="faq-card active" onclick="toggleFaq(this)">
+              <div class="faq-head">
+                Are your technicians licensed?
+                <i class="fa-solid fa-chevron-down"></i>
+              </div>
+              <div class="faq-body">
+                Yes. Every technician is professionally trained and certified to
+                perform HVAC installations, maintenance and repairs.
+              </div>
+            </div>
+
+            <div class="faq-card" onclick="toggleFaq(this)">
+              <div class="faq-head">
+                Do you offer financing?
+                <i class="fa-solid fa-chevron-down"></i>
+              </div>
+              <div class="faq-body">
+                Yes. Flexible financing options are available for qualifying
+                HVAC installations and replacements.
+              </div>
+            </div>
+
+            <div class="faq-card" onclick="toggleFaq(this)">
+              <div class="faq-head">
+                Do your repairs include a warranty?
+                <i class="fa-solid fa-chevron-down"></i>
+              </div>
+              <div class="faq-body">
+                Absolutely. Most repairs and installations include warranty
+                protection for added peace of mind.
+              </div>
+            </div>
+          </div>
+        </section>
+      </section>
+    </div>
+
+    <!-- =================================================================== -->
+    <!-- PAGE 7: CONTACT DESK & VIP COMFORT CLUB (`#contact`)               -->
+    <!-- =================================================================== -->
+    <div id="contact" class="page-view">
+      <section class="section-padding bg-light">
+        <div class="container">
+          <!-- VIP Comfort Club Section -->
+          <div
+            style="
+              background: var(--navy-dark);
+              color: white;
+              padding: 40px;
+              border-radius: var(--radius-lg);
+              margin-bottom: 60px;
+            "
+          >
+            <div class="grid-2">
+              <div>
+                <span
+                  class="pill-tag"
+                  style="
+                    background: var(--amber-accent);
+                    color: var(--navy-dark);
+                  "
+                  >VIP Membership</span
+                >
+                <h2 style="font-size: 2.2rem; margin: 15px 0; color: white">
+                  Join The VIP Comfort Club
+                </h2>
+                <p style="color: #94a3b8; margin-bottom: 20px">
+                  For just $14.99/mo, enjoy 2 annual tune-ups (Spring AC + Fall
+                  Heating), 15% discount on all repairs, zero emergency dispatch
+                  fees, and VIP queue priority.
+                </p>
+                <button
+                  class="btn btn-red"
+                  onclick="openBookingModal('VIP Comfort Club Signup')"
+                >
+                  Join VIP Club Now
+                </button>
+              </div>
+              <div
+                style="
+                  background: rgba(255, 255, 255, 0.05);
+                  padding: 30px;
+                  border-radius: var(--radius-md);
+                  border: 1px solid #334155;
+                "
+              >
+                <ul
+                  style="
+                    display: flex;
+                    flex-direction: column;
+                    gap: 12px;
+                    color: #cbd5e1;
+                  "
+                >
+                  <li>
+                    <i
+                      class="fa-solid fa-check"
+                      style="color: var(--cool-blue)"
+                    ></i>
+                    2 Free 21-Point Safety Inspections / Yr
+                  </li>
+                  <li>
+                    <i
+                      class="fa-solid fa-check"
+                      style="color: var(--cool-blue)"
+                    ></i>
+                    15% Off All Replacement Parts
+                  </li>
+                  <li>
+                    <i
+                      class="fa-solid fa-check"
+                      style="color: var(--cool-blue)"
+                    ></i>
+                    Front-of-Line Priority Emergency Queue
+                  </li>
+                </ul>
+              </div>
+            </div>
+          </div>
+
+          <div class="grid-2">
+            <div>
+              <span class="pill-tag">Service Desk</span>
+              <h2 style="font-size: 2.5rem; margin: 15px 0">
+                Contact Our Dispatch Office
+              </h2>
+              <p style="color: var(--slate-body); margin-bottom: 30px">
+                Dispatch operators active 24/7/365.
+              </p>
+
+              <div style="display: flex; flex-direction: column; gap: 20px">
+                <div style="display: flex; gap: 15px; align-items: center">
+                  <i
+                    class="fa-solid fa-phone"
+                    style="
+                      width: 45px;
+                      height: 45px;
+                      background: white;
+                      border-radius: 50%;
+                      display: flex;
+                      align-items: center;
+                      justify-content: center;
+                      color: var(--cool-blue);
+                      box-shadow: var(--shadow-soft);
+                    "
+                  ></i>
+                  <div>
+                    <strong>Dispatch Hotline</strong>
+                    <p style="color: var(--slate-light); font-size: 0.9rem">
+                      (800) 555-AERO
+                    </p>
+                  </div>
+                </div>
+                <div style="display: flex; gap: 15px; align-items: center">
+                  <i
+                    class="fa-solid fa-envelope"
+                    style="
+                      width: 45px;
+                      height: 45px;
+                      background: white;
+                      border-radius: 50%;
+                      display: flex;
+                      align-items: center;
+                      justify-content: center;
+                      color: var(--flame-red);
+                      box-shadow: var(--shadow-soft);
+                    "
+                  ></i>
+                  <div>
+                    <strong>Support Desk</strong>
+                    <p style="color: var(--slate-light); font-size: 0.9rem">
+                      dispatch@aeroclimatepro.com
+                    </p>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="photo-card" style="padding: 40px">
+              <h3>Schedule An HVAC Tech</h3>
+              <form
+                onsubmit="handleForm(event)"
+                style="
+                  display: flex;
+                  flex-direction: column;
+                  gap: 15px;
+                  margin-top: 20px;
+                "
+              >
+                <input
+                  type="text"
+                  placeholder="Full Name"
+                  required
+                  style="
+                    padding: 14px;
+                    border-radius: 10px;
+                    border: 1px solid var(--border-color);
+                    outline: none;
+                  "
+                />
+                <input
+                  type="tel"
+                  placeholder="Phone Number"
+                  required
+                  style="
+                    padding: 14px;
+                    border-radius: 10px;
+                    border: 1px solid var(--border-color);
+                    outline: none;
+                  "
+                />
+                <select
+                  style="
+                    padding: 14px;
+                    border-radius: 10px;
+                    border: 1px solid var(--border-color);
+                    outline: none;
+                  "
+                >
+                  <option>Select HVAC Issue</option>
+                  <option>AC Repair / Tune-Up</option>
+                  <option>Heating / Furnace Repair</option>
+                  <option>System Replacement Quote</option>
+                  <option>Duct Cleaning & Air Quality</option>
+                </select>
+                <textarea
+                  placeholder="Describe climate issue..."
+                  rows="3"
+                  style="
+                    padding: 14px;
+                    border-radius: 10px;
+                    border: 1px solid var(--border-color);
+                    outline: none;
+                  "
+                ></textarea>
+                <button class="btn btn-blue" type="submit">
+                  Submit Request
+                </button>
+              </form>
+            </div>
+          </div>
+        </div>
+      </section>
+    </div>
+
+    <!-- BOOKING MODAL -->
+    <div class="modal-overlay" id="bookingModal">
+      <div class="modal-card">
+        <span
+          style="
+            position: absolute;
+            top: 20px;
+            right: 20px;
+            font-size: 1.6rem;
+            cursor: pointer;
+          "
+          onclick="closeBookingModal()"
+          >&times;</span
+        >
+        <h3>Dispatch AeroClimate Technician</h3>
+        <p
+          style="
+            color: var(--slate-light);
+            font-size: 0.9rem;
+            margin-bottom: 20px;
+          "
+        >
+          Immediate appointment booking.
+        </p>
+
+        <form
+          onsubmit="handleModalSubmit(event)"
+          style="display: flex; flex-direction: column; gap: 15px"
+        >
+          <input
+            type="text"
+            id="modalServiceType"
+            readonly
+            style="
+              padding: 12px;
+              border-radius: 8px;
+              border: 1px solid var(--border-color);
+              background: #f1f5f9;
+              font-weight: 700;
+            "
+          />
+          <input
+            type="text"
+            placeholder="Your Full Name"
+            required
+            style="
+              padding: 12px;
+              border-radius: 8px;
+              border: 1px solid var(--border-color);
+            "
+          />
+          <input
+            type="tel"
+            placeholder="Phone Number"
+            required
+            style="
+              padding: 12px;
+              border-radius: 8px;
+              border: 1px solid var(--border-color);
+            "
+          />
+          <input
+            type="text"
+            placeholder="Property Street Address"
+            required
+            style="
+              padding: 12px;
+              border-radius: 8px;
+              border: 1px solid var(--border-color);
+            "
+          />
+          <button class="btn btn-red" type="submit">Confirm Dispatch</button>
+        </form>
+      </div>
+    </div>
+
+    <!-- FOOTER -->
+    <footer>
+      <div class="container">
+        <div class="grid-4 footer-col" style="margin-bottom: 50px">
+          <div>
+            <div class="logo" style="color: white; margin-bottom: 15px">
+              <div class="logo-icon">
+                <i class="fa-solid fa-temperature-half"></i>
+              </div>
+              <span>AeroClimate</span>
+            </div>
+            <p style="color: #94a3b8; font-size: 0.9rem">
+              EPA 608 Universal Certified HVAC Engineers. Upfront flat rate
+              pricing with 10-year equipment warranty.
+            </p>
+          </div>
+          <div>
+            <h4>Services</h4>
+            <ul>
+              <li>
+                <a href="#services" onclick="switchPage('services')"
+                  >Air Conditioning Repair</a
+                >
+              </li>
+              <li>
+                <a href="#services" onclick="switchPage('services')"
+                  >Heating & Furnace Repair</a
+                >
+              </li>
+              <li>
+                <a href="#services" onclick="switchPage('services')"
+                  >Ductless Mini-Splits</a
+                >
+              </li>
+            </ul>
+          </div>
+          <div>
+            <h4>Navigation</h4>
+            <ul>
+              <li>
+                <a href="#estimator" onclick="switchPage('estimator')"
+                  >Cost & SEER2 Calc</a
+                >
+              </li>
+              <li>
+                <a href="#air-quality" onclick="switchPage('air-quality')"
+                  >Air Quality & Ducts</a
+                >
+              </li>
+              <li>
+                <a href="#emergency" onclick="switchPage('emergency')"
+                  >24/7 Emergency Dispatch</a
+                >
+              </li>
+            </ul>
+          </div>
+          <div>
+            <h4>Dispatch Center</h4>
+            <p style="color: #94a3b8; font-size: 0.85rem">
+              Line: (800) 555-AERO
+            </p>
+            <p style="color: #94a3b8; font-size: 0.85rem; margin-top: 5px">
+              24/7 Emergency Response
+            </p>
+          </div>
+        </div>
+        <div
+          style="
+            text-align: center;
+            border-top: 1px solid #1e293b;
+            padding-top: 25px;
+            color: #94a3b8;
+            font-size: 0.85rem;
+          "
+        >
+          &copy; 2024 AeroClimate Pro HVAC Inc. EPA License #EPA-882194. All
+          rights reserved.
+        </div>
+      </div>
+    </footer>
+    <script src="scripts.js"></script>
+  </body>
+</html>
